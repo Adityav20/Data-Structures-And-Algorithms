@@ -11,6 +11,7 @@ Example 2:
 Input: s = "loveleetcode"
 Output: 2
 
+
 Example 3:
 Input: s = "aabb"
 Output: -1
