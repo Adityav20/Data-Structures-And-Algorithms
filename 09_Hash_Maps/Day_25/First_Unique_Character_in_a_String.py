@@ -24,3 +24,8 @@ def firstUniqChar(self, s: str) -> int:
         if f[s[i]] == 1:
             return i
     return -1
+
+s1 = "leetcode"
+s2 = "loveleetcode"
+s3 = "aabb"
+
