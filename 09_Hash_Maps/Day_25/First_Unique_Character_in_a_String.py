@@ -34,3 +34,6 @@ print(firstUniqChar(s1))
 print(firstUniqChar(s2))
 print(firstUniqChar(s3))
 print(firstUniqChar(s4))
+
+#Time Complexity = O(n)
+#Space Complexity = O(n)
