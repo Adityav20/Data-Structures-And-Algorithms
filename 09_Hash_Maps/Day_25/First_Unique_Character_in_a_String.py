@@ -28,7 +28,9 @@ def firstUniqChar(s):
 s1 = "leetcode"
 s2 = "loveleetcode"
 s3 = "aabb"
+s4 = "aabbccdde"
 
 print(firstUniqChar(s1))
 print(firstUniqChar(s2))
 print(firstUniqChar(s3))
+print(firstUniqChar(s4))
