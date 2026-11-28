@@ -15,7 +15,7 @@ Example 3:
 Input: s = "aabb"
 Output: -1
 """
-def firstUniqChar(self, s: str) -> int:
+def firstUniqChar(s):
     f = {}
     for i in s:
         f[i] = f.get(i, 0) + 1
@@ -29,3 +29,6 @@ s1 = "leetcode"
 s2 = "loveleetcode"
 s3 = "aabb"
 
+print(firstUniqChar(s1))
+print(firstUniqChar(s2))
+print(firstUniqChar(s3))
