@@ -37,3 +37,7 @@ magazine2 = "ab"
 
 ransomNote3 = "aa"
 magazine3 = "aab"
+
+print(canConstruct(ransomNote1, magazine1))
+print(canConstruct(ransomNote2, magazine2))
+print(canConstruct(ransomNote3, magazine3))
