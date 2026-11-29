@@ -41,3 +41,6 @@ magazine3 = "aab"
 print(canConstruct(ransomNote1, magazine1))
 print(canConstruct(ransomNote2, magazine2))
 print(canConstruct(ransomNote3, magazine3))
+
+#Time Complexity = O(n)
+#Space Complexity = O(n)
