@@ -12,4 +12,7 @@ Example 2:
 Input: ransomNote = "aa", magazine = "ab"
 Output: false
 
+Example 3:
+Input: ransomNote = "aa", magazine = "aab"
+Output: true
 """
