@@ -29,6 +29,11 @@ def canConstruct(ransomNote, magazine):
             return False
     return True
 
-ransomNote = "a", magazine = "b"
-ransomNote = "aa", magazine = "ab"
-ransomNote = "aa", magazine = "aab"
+ransomNote1 = "a"
+magazine1 = "b"
+
+ransomNote2 = "aa"
+magazine2 = "ab"
+
+ransomNote3 = "aa"
+magazine3 = "aab"
