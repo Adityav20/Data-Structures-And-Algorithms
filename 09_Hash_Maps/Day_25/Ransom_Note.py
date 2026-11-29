@@ -28,3 +28,7 @@ def canConstruct(ransomNote, magazine):
         if r[k] > m.get(k, 0):
             return False
     return True
+
+ransomNote = "a", magazine = "b"
+ransomNote = "aa", magazine = "ab"
+ransomNote = "aa", magazine = "aab"
