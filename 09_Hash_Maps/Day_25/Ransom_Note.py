@@ -16,7 +16,7 @@ Example 3:
 Input: ransomNote = "aa", magazine = "aab"
 Output: true
 """
-def canConstruct(self, ransomNote: str, magazine: str) -> bool:
+def canConstruct(ransomNote, magazine):
     r = {}
     m = {}
     ans = False
