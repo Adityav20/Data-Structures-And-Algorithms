@@ -16,3 +16,15 @@ Example 3:
 Input: ransomNote = "aa", magazine = "aab"
 Output: true
 """
+def canConstruct(self, ransomNote: str, magazine: str) -> bool:
+    r = {}
+    m = {}
+    ans = False
+    for i in ransomNote:
+        r[i] = r.get(i, 0) + 1
+    for j in magazine:
+        m[j] = m.get(j, 0) + 1
+    for k in ransomNote:
+        if r[k] > m.get(k, 0):
+            return False
+    return True
