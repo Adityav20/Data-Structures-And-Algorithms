@@ -12,4 +12,7 @@ Example 2:
 Input: text = "loonbalxballpoon"
 Output: 2
 
+Example 3:
+Input: text = "leetcode"
+Output: 0
 """
