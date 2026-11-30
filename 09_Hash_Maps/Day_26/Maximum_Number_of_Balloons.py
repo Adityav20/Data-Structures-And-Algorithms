@@ -29,3 +29,6 @@ text3 = "leetcode"
 print(maxNumberOfBalloons(text1))
 print(maxNumberOfBalloons(text2))
 print(maxNumberOfBalloons(text3))
+
+#Time Complexity = O(n)
+#Space Complexity = O(n)
