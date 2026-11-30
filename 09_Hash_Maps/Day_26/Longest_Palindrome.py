@@ -14,3 +14,24 @@ Input: s = "a"
 Output: 1
 Explanation: The longest palindrome that can be built is "a", whose length is 1.
 """
+def longestPalindrome(self, s: str) -> int:
+    have = {}
+    odd = False
+    ans = 0
+    for i in s:
+        have[i] = have.get(i, 0) + 1
+
+    for j in have:
+        if have.get(j, 0) % 2 == 0:
+            ans += have.get(j, 0)
+        else:
+            odd = True
+    
+    if odd == False:
+        return ans
+
+    for k in have:
+        if have.get(k, 0) % 2 == 1:
+            ans += have.get(k, 0) - 1
+    del have
+    return ans+1 
