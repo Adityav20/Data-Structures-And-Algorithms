@@ -42,3 +42,6 @@ s3 = "aaabbbccccdd"
 print(longestPalindrome(s1))
 print(longestPalindrome(s2))
 print(longestPalindrome(s3))
+
+#Time Complexity = O(n)
+#Space Complexity = O(n)
