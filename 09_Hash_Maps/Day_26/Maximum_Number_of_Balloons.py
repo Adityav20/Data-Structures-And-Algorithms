@@ -25,3 +25,7 @@ def maxNumberOfBalloons(text):
 text1 = "nlaebolko"
 text2 = "loonbalxballpoon"
 text3 = "leetcode"
+
+print(maxNumberOfBalloons(text1))
+print(maxNumberOfBalloons(text2))
+print(maxNumberOfBalloons(text3))
