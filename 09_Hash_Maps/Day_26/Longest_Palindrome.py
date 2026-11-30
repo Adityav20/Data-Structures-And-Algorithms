@@ -34,3 +34,11 @@ def longestPalindrome(s):
         if have.get(k, 0) % 2 == 1: #Adding all the odd chars but in pairs(3->2; 5->4; 7->6)
             ans += have.get(k, 0) - 1
     return ans+1
+
+s1 = "abccccdd"
+s2 = "a"
+s3 = "aaabbbccccdd"
+
+print(longestPalindrome(s1))
+print(longestPalindrome(s2))
+print(longestPalindrome(s3))
