@@ -16,8 +16,12 @@ Example 3:
 Input: text = "leetcode"
 Output: 0
 """
-def maxNumberOfBalloons(self, text: str) -> int:
+def maxNumberOfBalloons(text):
     have = {}
     for i in text:
         have[i] = have.get(i, 0) + 1
     return min(have.get("b", 0),have.get("a", 0),have.get("l", 0) // 2,have.get("o", 0) // 2,have.get("n", 0))
+
+text1 = "nlaebolko"
+text2 = "loonbalxballpoon"
+text3 = "leetcode"
