@@ -14,3 +14,12 @@ Example 3:
 Input: head = []
 Output: []
 """
+def reverseList(head):
+    curr = head
+    prev = None
+    while curr != None:
+        temp = curr.next
+        curr.next = prev
+        prev = curr
+        curr = temp
+    return prev
