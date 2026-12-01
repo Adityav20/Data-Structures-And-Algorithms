@@ -96,3 +96,6 @@ print(linkedListToList(reverseBetween(head1, 2, 4)))
 print(linkedListToList(reverseBetween(head2, 1, 1)))
 print(linkedListToList(reverseBetween(head3, 1, 2)))
 print(linkedListToList(reverseBetween(head4, 2, 3)))
+
+# Time Complexity: O(n)
+# Space Complexity: O(1)
