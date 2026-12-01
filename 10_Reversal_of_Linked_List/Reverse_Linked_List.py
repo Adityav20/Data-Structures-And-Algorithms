@@ -61,3 +61,6 @@ head3 = createLinkedList([])
 print(linkedListToList(reverseList(head1)))
 print(linkedListToList(reverseList(head2)))
 print(linkedListToList(reverseList(head3)))
+
+#Time Complexity = O(n)
+#Space Complexity = O(1)
