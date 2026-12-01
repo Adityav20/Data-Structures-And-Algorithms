@@ -85,3 +85,14 @@ def linkedListToList(head):
         head = head.next
 
     return result
+
+# Test cases
+head1 = createLinkedList([1, 2, 3, 4, 5])
+head2 = createLinkedList([5])
+head3 = createLinkedList([3, 5])
+head4 = createLinkedList([1, 2, 3])
+
+print(linkedListToList(reverseBetween(head1, 2, 4)))
+print(linkedListToList(reverseBetween(head2, 1, 1)))
+print(linkedListToList(reverseBetween(head3, 1, 2)))
+print(linkedListToList(reverseBetween(head4, 2, 3)))
