@@ -79,7 +79,6 @@ def reverseBetween(head: ListNode | None, left: int, right: int) -> ListNode | N
 #Convert linked list into a Python list for printing
 def linkedListToList(head):
     result = []
-
     while head != None:
         result.append(head.val)
         head = head.next
