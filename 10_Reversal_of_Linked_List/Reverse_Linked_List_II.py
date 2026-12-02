@@ -25,7 +25,6 @@ def createLinkedList(arr):
         nodes[i].next = nodes[i + 1]
     return nodes[0]
 
-
 # Main Solution
 def reverseBetween(head: ListNode | None, left: int, right: int) -> ListNode | None:
     if head == None:
