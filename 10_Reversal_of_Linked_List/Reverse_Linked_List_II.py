@@ -16,7 +16,6 @@ class ListNode:
         self.val = val
         self.next = None
 
-
 # Converts input array into a linked list
 def createLinkedList(arr):
     if not arr:
