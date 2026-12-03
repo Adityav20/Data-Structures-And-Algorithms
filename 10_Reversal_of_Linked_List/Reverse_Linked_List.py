@@ -46,7 +46,6 @@ def linkedListToList(head):
     while head != None:
         result.append(head.val)
         head = head.next
-
     return result
 
 # Test cases
