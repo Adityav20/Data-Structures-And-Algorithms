@@ -25,7 +25,6 @@ def createLinkedList(arr):
     if not arr:
         return None
     nodes = [ListNode(x) for x in arr]
-
     for i in range(len(nodes) - 1):
         nodes[i].next = nodes[i + 1]
 
