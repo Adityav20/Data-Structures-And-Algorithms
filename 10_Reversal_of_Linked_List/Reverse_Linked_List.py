@@ -43,7 +43,6 @@ def reverseList(head: ListNode | None) -> ListNode | None:
 # Convert linked list into a Python list for printing
 def linkedListToList(head):
     result = []
-
     while head != None:
         result.append(head.val)
         head = head.next
