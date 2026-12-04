@@ -28,7 +28,6 @@ def longestPalindrome(s):
             odd = True
     if odd == False:
         return ans
-
     for k in have:
         if have.get(k, 0) % 2 == 1: #Adding all the odd chars but in pairs(3->2; 5->4; 7->6)
             ans += have.get(k, 0) - 1
