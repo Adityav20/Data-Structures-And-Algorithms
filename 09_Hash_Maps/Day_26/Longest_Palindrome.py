@@ -20,7 +20,6 @@ def longestPalindrome(s):
     ans = 0
     for i in s:
         have[i] = have.get(i, 0) + 1
-
     for j in have:
         if have.get(j, 0) % 2 == 0: #Adding all the even chars
             ans += have.get(j, 0)
