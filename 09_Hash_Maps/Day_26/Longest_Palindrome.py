@@ -26,7 +26,6 @@ def longestPalindrome(s):
             ans += have.get(j, 0)
         else:
             odd = True
-    
     if odd == False:
         return ans
 
