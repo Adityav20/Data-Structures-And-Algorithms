@@ -123,3 +123,6 @@ print(linkedListToList(swapPairs(head3)))
 print(linkedListToList(swapPairs(head4)))
 print(linkedListToList(swapPairs(head5)))
 print(linkedListToList(swapPairs(head6)))
+
+# Time Complexity: O(n)
+# Space Complexity: O(1)
