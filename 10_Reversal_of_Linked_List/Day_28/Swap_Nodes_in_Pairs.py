@@ -18,7 +18,47 @@ Example 4:
 Input: head = [1,2,3]
 Output: [2,1,3]
 """
+def reverse(head: ListNode | None, times: int):
+    curr = head
+    prev = head
+    while times:
+        nxt = curr.next
+        curr.next = prev
+        prev = curr
+        curr = nxt
+    return
+
 def swapPairs(head):
+    if head == None:
+        return head
+    size = 2
+    left = head
+    prevLeft = None
+    right = None
+    res = None
+    while True:
+        right = left
+        for i in range(size-1):
+            if right == None:
+                break
+            right = right.next
+        if right:
+            nextLeft = right.next
+            self.reverse(left,size)
+            if prevLeft:
+                prevLeft.next = right
+            prevLeft = left
+            if res == None:
+                res = right
+            left = nextLeft
+        else:
+            if prevLeft:
+                prevLeft.next = left
+            if res == None:
+                res = left
+        break
+    return res
+    
 
 
 head1 = [1,2,3,4]
