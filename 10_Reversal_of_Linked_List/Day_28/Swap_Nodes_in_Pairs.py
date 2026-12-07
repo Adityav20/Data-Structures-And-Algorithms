@@ -18,14 +18,15 @@ Example 4:
 Input: head = [1,2,3]
 Output: [2,1,3]
 """
-def reverse(head: ListNode | None, times: int):
+def reverse(self, head: ListNode | None, times: int):
     curr = head
-    prev = head
+    prev = None
     while times:
         nxt = curr.next
         curr.next = prev
         prev = curr
         curr = nxt
+        times-=1
     return
 
 def swapPairs(head):
@@ -56,7 +57,7 @@ def swapPairs(head):
                 prevLeft.next = left
             if res == None:
                 res = left
-        break
+            break
     return res
     
 
