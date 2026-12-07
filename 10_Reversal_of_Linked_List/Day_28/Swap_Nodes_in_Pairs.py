@@ -18,7 +18,24 @@ Example 4:
 Input: head = [1,2,3]
 Output: [2,1,3]
 """
-def reverse(self, head: ListNode | None, times: int):
+# Each node contains a value and a reference to the next node
+class ListNode:
+    def __init__(self, val=0):
+        self.val = val
+        self.next = None
+
+# Converts input array into a linked list
+def createLinkedList(arr):
+    if not arr:
+        return None
+    nodes = [ListNode(x) for x in arr]
+    for i in range(len(nodes) - 1):
+        nodes[i].next = nodes[i + 1]
+    return nodes[0]
+
+
+# Reverse the specified number of nodes
+def reverse(head, times):
     curr = head
     prev = None
     while times:
@@ -26,48 +43,83 @@ def reverse(self, head: ListNode | None, times: int):
         curr.next = prev
         prev = curr
         curr = nxt
-        times-=1
+        times -= 1
     return
 
+# Main Solution
 def swapPairs(head):
     if head == None:
         return head
+
     size = 2
     left = head
     prevLeft = None
     right = None
     res = None
+
     while True:
         right = left
-        for i in range(size-1):
+
+        # Find the last node of the current pair
+        for i in range(size - 1):
             if right == None:
                 break
             right = right.next
+
+        # If a complete pair exists
         if right:
+            # Store the beginning of the next pair
             nextLeft = right.next
-            self.reverse(left,size)
+
+            # Reverse the current pair
+            reverse(left, size)
+
+            # Connect the previous pair to the reversed pair
             if prevLeft:
                 prevLeft.next = right
+
+            # Store the last node of the reversed pair
             prevLeft = left
+
+            # Store the new head of the linked list
             if res == None:
                 res = right
+
+            # Move to the next pair
             left = nextLeft
+
+        # If fewer than two nodes remain
         else:
+            # Connect the remaining node, if any
             if prevLeft:
                 prevLeft.next = left
             if res == None:
                 res = left
             break
+
     return res
-    
 
 
-head1 = [1,2,3,4]
-head2 = []
-head3 = [1]
-head4 = [1,2,3]
+# Convert linked list into a Python list for printing
+def linkedListToList(head):
+    result = []
+    while head != None:
+        result.append(head.val)
+        head = head.next
+    return result
 
-print(swapPairs(head1))
-print(swapPairs(head2))
-print(swapPairs(head3))
-print(swapPairs(head4))
+
+# Test cases
+head1 = createLinkedList([1, 2, 3, 4])
+head2 = createLinkedList([])
+head3 = createLinkedList([1])
+head4 = createLinkedList([1, 2, 3])
+head5 = createLinkedList([1, 2, 3, 4, 5])
+head6 = createLinkedList([1, 2])
+
+print(linkedListToList(swapPairs(head1)))
+print(linkedListToList(swapPairs(head2)))
+print(linkedListToList(swapPairs(head3)))
+print(linkedListToList(swapPairs(head4)))
+print(linkedListToList(swapPairs(head5)))
+print(linkedListToList(swapPairs(head6)))
