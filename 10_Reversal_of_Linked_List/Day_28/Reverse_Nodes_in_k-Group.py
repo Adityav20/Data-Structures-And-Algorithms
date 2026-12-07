@@ -116,3 +116,6 @@ print(linkedListToList(reverseKGroup(head3, 5)))
 print(linkedListToList(reverseKGroup(head4, 3)))
 print(linkedListToList(reverseKGroup(head5, 1)))
 print(linkedListToList(reverseKGroup(head6, 2)))
+
+# Time Complexity: O(n)
+# Space Complexity: O(1)
