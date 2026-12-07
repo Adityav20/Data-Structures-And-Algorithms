@@ -18,3 +18,15 @@ Example 4:
 Input: head = [1,2,3]
 Output: [2,1,3]
 """
+def swapPairs(head):
+
+
+head1 = [1,2,3,4]
+head2 = []
+head3 = [1]
+head4 = [1,2,3]
+
+print(swapPairs(head1))
+print(swapPairs(head2))
+print(swapPairs(head3))
+print(swapPairs(head4))
