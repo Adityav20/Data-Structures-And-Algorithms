@@ -84,3 +84,6 @@ print(linkedListToList(rotateRight(head3, 5)))
 print(linkedListToList(rotateRight(head4, 2)))
 print(linkedListToList(rotateRight(head5, 5)))
 print(linkedListToList(rotateRight(head6, 0)))
+
+# Time Complexity: O(n)
+# Space Complexity: O(1)
