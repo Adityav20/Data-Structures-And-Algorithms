@@ -49,3 +49,6 @@ x3 = 0
 print(findCeil(arr1, x1))
 print(findCeil(arr2, x2))
 print(findCeil(arr3, x3))
+
+# Time Complexity: O(nlogn)
+# Space Complexity: O(1)
