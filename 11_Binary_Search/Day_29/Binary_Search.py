@@ -37,5 +37,5 @@ target2 = 2
 print(search(nums1, target1))
 print(search(nums2, target2))
 
-# Time Complexity: O(n)
+# Time Complexity: O(nlogn)
 # Space Complexity: O(1)
