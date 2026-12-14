@@ -14,3 +14,25 @@ Input: nums = [-1,0,3,5,9,12], target = 2
 Output: -1
 Explanation: 2 does not exist in nums so return -1
 """
+def search(nums, target):
+    low = 0
+    high = len(nums) - 1
+    while low <= high:
+        mid = (low+high)//2
+        guess = nums[mid]
+        if guess == target:
+            return mid
+        if guess < target:
+            low = mid+1
+        else:
+            high = mid-1
+    return -1
+
+nums1 = [-1,0,3,5,9,12]
+target1 = 9
+
+nums2 = [-1,0,3,5,9,12]
+target2 = 2
+
+print(search(nums1, target1))
+print(search(nums2, target2))
