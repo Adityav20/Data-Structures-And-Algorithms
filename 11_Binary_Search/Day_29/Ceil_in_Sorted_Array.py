@@ -21,3 +21,31 @@ Input: arr = [1, 1, 2, 8, 10, 11, 12, 19], x = 0
 Output: 0
 Explanation: Smallest number greater than 0 is 1, whose indices are 0 and 1. The index of the first occurrence is 0.
 """
+def findCeil(arr, x):
+    low = 0
+    high = len(arr) - 1
+    ans = -1
+
+    while low <= high:
+        mid = (low + high)//2
+        guess = arr[mid]
+        if guess >= x:
+            ans = mid
+            high = mid - 1
+        else:
+            low = mid + 1
+
+    return ans
+
+arr1 = [1, 2, 8, 10, 11, 12, 19]
+x1 = 5
+
+arr2 = [1, 2, 8, 10, 11, 12, 19]
+x2 = 20
+
+arr3 = [1, 1, 2, 8, 10, 11, 12, 19]
+x3 = 0
+
+print(findCeil(arr1, x1))
+print(findCeil(arr2, x2))
+print(findCeil(arr3, x3))
